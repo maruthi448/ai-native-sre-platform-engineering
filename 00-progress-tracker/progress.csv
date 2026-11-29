@@ -1,0 +1,21 @@
+day,assessment,score,max_score,status,notes
+1,CPU utilization,14,15,completed,Highest independently attained attempt
+1,Memory utilization,8,10,completed,Threshold equality boundary
+1,Strings numeric quiz,5,5,completed,Fundamentals
+1,Kubernetes log analyzer,7,10,completed,Incorrect severity Boolean operator
+1,Contains Duplicate brute force,8,10,completed,Original attempt initially returned wrong type
+1,Contains Duplicate hash set,9.5,10,completed,8 of 8 test cases on final attempt
+1,Complexity explanation,1.5,5,completed,Time-space confusion
+1,Python fundamentals,15,20,completed,Object references and unique set values
+1,AI-generated code review,5.5,15,completed,Hardcoded threshold and incomplete explanations
+1,DAY TOTAL,73.5,100,completed,DSA 001 already included
+2,Complexity revision,2.5,4,completed,Single traversal vs nested comparisons
+2,Boundary conditions revision,3.25,4,completed,16 of 16 enumerated boundary cases
+2,Parameterized functions,,4,pending,Do not publish answers before attempt
+2,Object references,,4,pending,
+2,Sets and hashing,,4,pending,
+2,Collections and dictionaries,,25,pending,
+2,Two Sum,,25,pending,
+2,Kafka automation,,20,pending,
+2,Code quality and explanation,,10,pending,
+2,DAY EARNED SO FAR,5.75,100,in_progress,Assessed accuracy 5.75 of 8
