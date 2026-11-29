@@ -89,6 +89,20 @@
 
 Deliverables start as **sanitized simulated implementations**. Don't publish employer IP, private infrastructure diagrams, real Slack messages, identifiers, credentials, customer data or operational endpoints in this public repository. Requirements may be translated into generic examples; actual work against company systems must follow organizational policy.
 
+## December 2026 — explicit LeetCode / DSA schedule
+
+**Target:** 30 *new* problems from December 1–28, with December 29–31 reserved for timed review and weak-pattern re-solves. **Difficulty:** 15 Easy, 15 Medium (according to LeetCode's commonly listed difficulties). This is an aspirational schedule, not a reason to copy solutions or skip concepts. DSA 001 Contains Duplicate completed in November is not counted again. DSA 002 Two Sum is next.
+
+| Week | Pattern | Problems (difficulty) |
+|---|---|---|
+| Dec 1–7 | Arrays, hashing, dictionaries | Two Sum (E); Valid Anagram (E); Group Anagrams (M); Two Sum II – Input Array Is Sorted (M); Majority Element (E); Top K Frequent Elements (M); Intersection of Two Arrays (E) |
+| Dec 8–14 | Strings, two pointers | Valid Palindrome (E); Reverse String (E); Move Zeroes (E); Best Time to Buy and Sell Stock (E); Container With Most Water (M); 3Sum (M); Is Subsequence (E) |
+| Dec 15–21 | Sliding window and prefix sums | Contains Duplicate II (E); Maximum Average Subarray I (E); Minimum Size Subarray Sum (M); Longest Substring Without Repeating Characters (M); Longest Repeating Character Replacement (M); Subarray Sum Equals K (M); Find Pivot Index (E); Range Sum Query – Immutable (E) |
+| Dec 22–28 | Stack, binary search, intervals | Valid Parentheses (E); Min Stack (M); Daily Temperatures (M); Binary Search (E); Search Insert Position (E); Search in Rotated Sorted Array (M); Merge Intervals (M); Koko Eating Bananas (M) |
+| Dec 29–31 | Consolidation | Re-solve previously failed medium problems without AI, timed mock, Git notes, mistake review; **do not count re-solves as new unique problems** |
+
+**Daily:** 75m LeetCode/Python, 75m SRE/distributed systems, 60m actual sanitized Kafka/Slack/DR automation coding, 30m review/test/Git. Some medium problems require >1 session; prioritize independent mastery over exact daily quotas. For each problem save original attempt, boundary cases, brute/optimized tradeoff, Big-O, and a production-facing explanation. This DSA strand continues in January–April while other stages build.
+
 ## Month-by-month operational milestones
 
 | Month | DSA cumulative target | Main technical focus and tangible output |
