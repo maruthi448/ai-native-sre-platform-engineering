@@ -21,7 +21,9 @@ See [assessment log](00-progress-tracker/assessments.md), [progress CSV](00-prog
 - [DSA 001 — Contains Duplicate](02-dsa/001-contains-duplicate/README.md)
 - [DSA 002 — Two Sum](02-dsa/002-two-sum/README.md) (**no solution until independently attempted**)
 - [Kafka inventory synthetic project](10-production-projects/kafka-inventory/README.md)
-- [Revision plan](12-revision-notes/revision-calendar.md)
+- [Revision plan](12-revision-notes/revision-calendar.md) and [active-recall cards](12-revision-notes/active-recall-cards.md)
+- [Day 2 original assessed submissions](01-python/day-002/submitted-assessments.md) and [boundary regression tests](01-python/day-002/test_assessed_boundaries.py)
+- [Daily Git documentation and PR playbook](00-progress-tracker/daily-update-playbook.md)
 
 ## Run examples and tests
 ```bash
