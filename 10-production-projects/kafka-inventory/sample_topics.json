@@ -1,0 +1,5 @@
+[
+  {"cluster": "cluster-01", "region": "scus", "topic": "picking-events", "partitions": 12},
+  {"cluster": "cluster-02", "region": "eus", "topic": "dispatch-events", "partitions": 6},
+  {"cluster": "cluster-01", "region": "scus", "topic": "packing-events", "partitions": 8}
+]
