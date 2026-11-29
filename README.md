@@ -15,7 +15,9 @@ A version-controlled 180-day learning journal for Python, data structures and al
 See [assessment log](00-progress-tracker/assessments.md), [progress CSV](00-progress-tracker/progress.csv) and [mistake register](00-progress-tracker/mistakes.md).
 
 ## How to navigate
-- [Learning roadmap](00-progress-tracker/roadmap.md) and [daily journal](00-progress-tracker/daily-journal.md)
+- [**Updated 5-stage interview roadmap**](00-progress-tracker/roadmap.md): **LeetCode/DSA → SRE → Infra/Cloud → AI/MLOps → AI-native Platform Engineering** (March–April 2027 interview target)
+- [Daily journal](00-progress-tracker/daily-journal.md)
+- **Immediate practice projects:** [Kafka multi-cluster topic/partition comparisons](10-production-projects/kafka-inventory/requirements-and-tests.md) · [Slack EOD deployment thread reconciliation](10-production-projects/slack-eod-deployments/README.md) · [DR post-validation](10-production-projects/dr-post-validation/README.md)
 - [Day 1 Python](01-python/day-001/README.md): CPU and memory thresholds, log parsing, AI-generated code review
 - [Day 2 Python](01-python/day-002/README.md): algorithmic complexity, boundaries, parameterized functions (in progress)
 - [DSA 001 — Contains Duplicate](02-dsa/001-contains-duplicate/README.md)
