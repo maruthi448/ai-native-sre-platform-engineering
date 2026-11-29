@@ -91,7 +91,7 @@ Deliverables start as **sanitized simulated implementations**. Don't publish emp
 
 ## December 2026 — explicit LeetCode / DSA schedule
 
-**Target:** 30 *new* problems from December 1–28, with December 29–31 reserved for timed review and weak-pattern re-solves. **Difficulty:** 15 Easy, 15 Medium (according to LeetCode's commonly listed difficulties). This is an aspirational schedule, not a reason to copy solutions or skip concepts. DSA 001 Contains Duplicate completed in November is not counted again. DSA 002 Two Sum is next.
+**Target:** 30 *new* problems from December 1–28, with December 29–31 reserved for timed review and weak-pattern re-solves. **Difficulty:** 16 Easy, 14 Medium (according to LeetCode's commonly listed difficulties). This is an aspirational schedule, not a reason to copy solutions or skip concepts. DSA 001 Contains Duplicate completed in November is not counted again. DSA 002 Two Sum is next.
 
 | Week | Pattern | Problems (difficulty) |
 |---|---|---|
